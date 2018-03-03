@@ -1,0 +1,7 @@
+
+* First post
+
+  I recently found that Github Wiki supports org-mode. Yay!  Although I instantly found that it's parser is somewhat rudimentary, it is still better than nothing.   I had my blog based on Jekyll, and tweaked sources based on org-mode, Makefile, and my custom tools, but I'm tired of maintaining it as a lot of times my Jekyll plug-ins turned out useless.  Although Github wiki is not powerful enough to be used as a full-feature blog (no support for feeds and comments), but at least I know how it work, and I usually use my blog to spit out my thought, not to get agreement/opinon from others. =:)=
+
+
+  

@@ -1,1 +1,5 @@
-Welcome to the blog wiki!
+
+* Welcome to the Seong-Kook Shin's blog.
+
+  - [[./first-post][First post here]]
+
